@@ -30,6 +30,10 @@ apps:
     daemon: simple
     plugs: [camera,network-bind]
 
+hooks:
+  install:
+    plugs: [ "network" ]
+
 parts:
   mjpeg-streamer:
     plugin: cmake

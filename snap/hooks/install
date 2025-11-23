@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "Please run 'sudo snap connect mjpg-streamer:camera' to allow the app to access your camera."
